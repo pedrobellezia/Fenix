@@ -34,7 +34,6 @@ defineProps<{
         border-radius: .75rem;
         padding: 24px;
         max-width: 14.625rem;
-        max-height: 8.5rem;
     }
 
     .short-card__icon {

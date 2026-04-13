@@ -28,7 +28,7 @@ const shortCards = [
     <template #default>
       <HappyMessage />
       
-      <div  class="short-card-container">
+      <div class="short-card-container">
         <ShortCard v-for="card in shortCards" :key="card.title" :icon="card.icon" :title="card.title" :description="card.description" />
       </div>
 

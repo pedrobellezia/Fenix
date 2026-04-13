@@ -36,10 +36,17 @@ defineProps<{
         max-width: 14.625rem;
     }
 
-    .short-card__icon {
-        width: 1.25rem;
-        height: 1.25rem;
-        color: #059669;
+    h3{
+        font-size: 16px;
+        font-weight: 700;
         margin-bottom: 0.5rem;
     }
+
+    .short-card__icon {
+        width: 2rem;
+        height: 2rem;
+        color: rgb(212, 72, 143);
+        margin-bottom: 0.5rem;
+    }
+
 </style>

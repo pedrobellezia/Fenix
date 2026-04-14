@@ -2,6 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import type { RouteRecordRaw } from 'vue-router'
 import Home from '../views/Home/Home.vue'
 import Perfil from '../views/Perfil/Perfil.vue'
+import Forum from '../views/Forum/Forum.vue'
 
 const routes: RouteRecordRaw[] = [
   {
@@ -13,6 +14,11 @@ const routes: RouteRecordRaw[] = [
     path: '/perfil',
     name: 'Perfil',
     component: Perfil,
+  },
+  {
+    path: '/forum',
+    name: 'Forum',
+    component: Forum,
   }
 ]
 

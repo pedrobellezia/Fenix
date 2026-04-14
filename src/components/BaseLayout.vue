@@ -7,14 +7,22 @@ import {
   Stethoscope,
   User,
 } from 'lucide-vue-next'
+import { useRoute, useRouter } from 'vue-router';
+
+const router = useRouter();
+const route = useRoute();
+
+function goTo(link: string) {
+  router.push(link);
+}
 
 const navItems = [
-  { label: 'Início', icon: Home, active: true },
-  { label: 'Meu Perfil', icon: User, active: false },
-  { label: 'Fórum', icon: MessageCircle, active: false },
-  { label: 'Profissionais', icon: Stethoscope, active: false },
-  { label: 'Mensagens', icon: Mail, active: false },
-  { label: 'Início', icon: BookOpen, active: false },
+  { label: 'Início', icon: Home, link: '/' },
+  { label: 'Meu Perfil', icon: User, link: '/perfil' },
+  { label: 'Fórum', icon: MessageCircle, link: '/forum' },
+  { label: 'Profissionais', icon: Stethoscope, link: '/profissionais' },
+  { label: 'Mensagens', icon: Mail, link: '/mensagens' },
+  { label: 'Guia', icon: BookOpen, link: '/guide' },
 ]
 
 </script>
@@ -29,12 +37,8 @@ const navItems = [
     <div class="container">
       <nav>
         <div>
-          <button
-            v-for="item in navItems"
-            :key="`${item.label}-${item.active}`"
-            :class="{ in_use: item.active }"
-            type="button"
-          >
+          <button v-for="item in navItems" :key="`${item.label}`" :class="{ in_use: route.path === item.link }"
+            type="button" @click="goTo(item.link)">
             <component :is="item.icon" />
             {{ item.label }}
           </button>
@@ -68,20 +72,6 @@ header {
   align-items: flex-start;
   justify-content: center;
   flex-shrink: 0;
-}
-
-header h3 {
-  margin: 0;
-  font-size: 1.5rem;
-  color: #fff;
-  font-style: normal;
-  font-weight: 700;
-}
-
-header p {
-  color: #c5fadf;
-  font-size: 0.875rem;
-  margin: 0;
 }
 
 .container {

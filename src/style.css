@@ -1,7 +1,36 @@
-body{
-  margin: 0
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+:root {
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-h1, h2, h3, h4, h5, h6, p{
+* {
+  font-family: inherit;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h4,
+h5,
+h6   {
+  margin: 0;
+}
+
+h3 {
+  margin: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  color: #fff;
+  font-style: normal;
+  font-weight: 700;
+}
+
+header p {
+  color: #c5fadf;
+  font-size: 0.875rem;
   margin: 0;
 }

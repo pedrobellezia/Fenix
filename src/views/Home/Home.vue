@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { Info, Stethoscope, Users } from 'lucide-vue-next'
 import ShortCard from '../../components/ShortCard.vue';
-import TesteLayout from '../../components/TesteLayout.vue'
 import HappyMessage from './components/HappyMessage.vue';
+import BaseLayout from '../../components/BaseLayout.vue';
 
 const shortCards = [
   {
@@ -24,7 +24,7 @@ const shortCards = [
 </script>
 
 <template>
-  <TesteLayout>
+  <BaseLayout>
     <template #default>
       <HappyMessage />
       
@@ -33,7 +33,7 @@ const shortCards = [
       </div>
 
     </template>
-  </TesteLayout>
+  </BaseLayout>
 </template>
 
 <style scoped>

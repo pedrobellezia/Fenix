@@ -1,10 +1,7 @@
 <script setup lang="ts">
 import {
-  BookOpen,
   Home,
-  Mail,
   MessageCircle,
-  Stethoscope,
   User,
 } from 'lucide-vue-next'
 import { useRoute, useRouter } from 'vue-router';
@@ -20,9 +17,6 @@ const navItems = [
   { label: 'Início', icon: Home, link: '/' },
   { label: 'Meu Perfil', icon: User, link: '/perfil' },
   { label: 'Fórum', icon: MessageCircle, link: '/forum' },
-  { label: 'Profissionais', icon: Stethoscope, link: '/profissionais' },
-  { label: 'Mensagens', icon: Mail, link: '/mensagens' },
-  { label: 'Guia', icon: BookOpen, link: '/guide' },
 ]
 
 </script>

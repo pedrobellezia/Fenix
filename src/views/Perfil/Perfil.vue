@@ -15,11 +15,6 @@ const testProps = ref({
 <template>
   <TesteLayout>
     <section class="profile-page">
-      <header class="profile-header">
-        <h2>{{ testProps.title }}</h2>
-        <p>Atualize seus dados e mantenha sua rede de apoio informada sobre sua fase atual.</p>
-      </header>
-
       <div class="profile-card">
         <div class="profile-avatar">
           <img :src="testProps.image" :alt="testProps.title">
@@ -77,23 +72,6 @@ const testProps = ref({
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
-}
-
-.profile-header {
-  background: linear-gradient(135deg, #10b981 0%, #0ea271 100%);
-  box-shadow: 0 0.5rem 2rem rgba(16, 185, 129, 0.15);
-  border-radius: 1rem;
-  padding: 1.5rem;
-  color: #fff;
-}
-
-.profile-header h2 {
-  margin: 0 0 0.5rem;
-}
-
-.profile-header p {
-  margin: 0;
-  color: #d1fae5;
 }
 
 .profile-card {
